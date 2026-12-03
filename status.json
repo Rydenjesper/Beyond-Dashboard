@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-01T21:12:47.985Z",
+ "checked": "2026-12-03T02:25:18.562Z",
  "urls": 247,
- "failing": 4,
+ "failing": 2,
  "results": {
   "elpris": {
    "ok": true,
@@ -12,15 +12,7 @@
    "of": 1
   },
   "weather": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://wttr.in/59.330,18.070?format=j1",
-     "status": 500,
-     "cors": false,
-     "ok": false
-    }
-   ],
+   "ok": true,
    "of": 10
   },
   "air": {
@@ -87,19 +79,19 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-01&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-03&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-01&biddingArea=SE1",
-     "status": 200,
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-03&biddingArea=SE1",
+     "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-01&biddingArea=SE2",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-03&biddingArea=SE2",
      "status": 403,
      "cors": false,
      "ok": false
@@ -172,16 +164,7 @@
    "of": 7
   },
   "chess": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.chess.com/pub/player/magnuscarlsen/stats",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "timeout"
-    }
-   ],
+   "ok": true,
    "of": 2
   },
   "f1": {
