@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T04:22:55.022Z",
+ "checked": "2026-12-05T12:02:44.180Z",
  "urls": 247,
  "failing": 2,
  "results": {
@@ -79,19 +79,19 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-04&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-05&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-04&biddingArea=SE1",
-     "status": 200,
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-05&biddingArea=SE1",
+     "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-04&biddingArea=SE2",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-05&biddingArea=SE2",
      "status": 403,
      "cors": false,
      "ok": false
