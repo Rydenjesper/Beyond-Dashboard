@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-05T12:02:44.180Z",
+ "checked": "2026-12-06T11:59:50.222Z",
  "urls": 247,
- "failing": 2,
+ "failing": 3,
  "results": {
   "elpris": {
    "ok": true,
@@ -79,19 +79,19 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-05&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-06&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-05&biddingArea=SE1",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-06&biddingArea=SE1",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-05&biddingArea=SE2",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-06&biddingArea=SE2",
      "status": 403,
      "cors": false,
      "ok": false
@@ -384,7 +384,16 @@
    "of": 1
   },
   "bp_trending_books": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://openlibrary.org/trending/daily.json?limit=15",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 1
   },
   "bp_trivia": {
