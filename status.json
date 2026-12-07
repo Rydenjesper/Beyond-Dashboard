@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-06T11:59:50.222Z",
+ "checked": "2026-12-07T13:34:38.433Z",
  "urls": 247,
- "failing": 3,
+ "failing": 5,
  "results": {
   "elpris": {
    "ok": true,
@@ -68,7 +68,27 @@
    "of": 1
   },
   "ecb": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MRR_FR.LEV?startPeriod=2024-12-07&format=jsondata",
+     "status": 503,
+     "cors": false,
+     "ok": false
+    },
+    {
+     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MLFR.LEV?lastNObservations=1&format=jsondata",
+     "status": 503,
+     "cors": false,
+     "ok": false
+    },
+    {
+     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MLFR.LEV?startPeriod=2024-12-07&format=jsondata",
+     "status": 503,
+     "cors": false,
+     "ok": false
+    }
+   ],
    "of": 6
   },
   "eurostat": {
@@ -79,19 +99,19 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-06&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-07&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-06&biddingArea=SE1",
-     "status": 403,
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-07&biddingArea=SE1",
+     "status": 200,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-06&biddingArea=SE2",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-07&biddingArea=SE2",
      "status": 403,
      "cors": false,
      "ok": false
@@ -144,7 +164,15 @@
    "of": 1
   },
   "github": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.github.com/repos/anthropics/claude-code",
+     "status": 403,
+     "cors": true,
+     "ok": false
+    }
+   ],
    "of": 1
   },
   "npm": {
@@ -384,16 +412,7 @@
    "of": 1
   },
   "bp_trending_books": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://openlibrary.org/trending/daily.json?limit=15",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 1
   },
   "bp_trivia": {
@@ -413,7 +432,15 @@
    "of": 1
   },
   "bp_gh_firehose": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.github.com/events?per_page=20",
+     "status": 403,
+     "cors": true,
+     "ok": false
+    }
+   ],
    "of": 1
   },
   "bp_devto": {
