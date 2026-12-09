@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-08T14:33:00.390Z",
+ "checked": "2026-12-09T16:51:55.054Z",
  "urls": 247,
- "failing": 4,
+ "failing": 6,
  "results": {
   "elpris": {
    "ok": true,
@@ -28,7 +28,16 @@
    "of": 1
   },
   "iss": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.wheretheiss.at/v1/satellites/25544",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 1
   },
   "crypto": {
@@ -47,7 +56,7 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://api.open-meteo.com/v1/forecast?latitude=59.33&longitude=18.07&hourly=wind_speed_10m,wind_gusts_10m&forecast_hours=24&timezone=auto",
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=59.33&longitude=18.07&hourly=temperature_2m,precipitation&forecast_hours=24&timezone=auto",
      "status": 0,
      "cors": false,
      "ok": false,
@@ -77,28 +86,7 @@
    "of": 1
   },
   "ecb": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=1&format=jsondata",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "timeout"
-    },
-    {
-     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?startPeriod=2024-12-08&format=jsondata",
-     "status": 503,
-     "cors": false,
-     "ok": false
-    },
-    {
-     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=1&format=jsondata",
-     "status": 503,
-     "cors": false,
-     "ok": false
-    }
-   ],
+   "ok": true,
    "of": 6
   },
   "eurostat": {
@@ -109,20 +97,20 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-08&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-09&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-08&biddingArea=SE1",
-     "status": 403,
-     "cors": false,
-     "ok": false
-    },
-    {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-08&biddingArea=SE2",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-09&biddingArea=SE1",
      "status": 200,
+     "cors": false,
+     "ok": false
+    },
+    {
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-09&biddingArea=SE2",
+     "status": 403,
      "cors": false,
      "ok": false
     }
@@ -142,7 +130,16 @@
    "of": 2
   },
   "iss_far": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.wheretheiss.at/v1/satellites/25544",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 1
   },
   "vs_pole": {
@@ -446,7 +443,16 @@
    "of": 1
   },
   "bp_iss_raw": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.wheretheiss.at/v1/satellites/25544",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 1
   }
  }
