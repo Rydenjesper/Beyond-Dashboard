@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-09T16:51:55.054Z",
+ "checked": "2026-12-10T18:21:07.620Z",
  "urls": 247,
- "failing": 6,
+ "failing": 4,
  "results": {
   "elpris": {
    "ok": true,
@@ -28,16 +28,7 @@
    "of": 1
   },
   "iss": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.wheretheiss.at/v1/satellites/25544",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 1
   },
   "crypto": {
@@ -53,16 +44,7 @@
    "of": 14
   },
   "forecast": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.open-meteo.com/v1/forecast?latitude=59.33&longitude=18.07&hourly=temperature_2m,precipitation&forecast_hours=24&timezone=auto",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 4
   },
   "coin_chart": {
@@ -97,20 +79,20 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-09&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-10&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-09&biddingArea=SE1",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-10&biddingArea=SE1",
      "status": 200,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-09&biddingArea=SE2",
-     "status": 403,
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-10&biddingArea=SE2",
+     "status": 200,
      "cors": false,
      "ok": false
     }
@@ -126,24 +108,33 @@
    "of": 3
   },
   "aurora": {
-   "ok": true,
-   "of": 2
-  },
-  "iss_far": {
    "ok": false,
    "failed": [
     {
-     "url": "https://api.wheretheiss.at/v1/satellites/25544",
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=69.65&longitude=18.96&current=cloud_cover,is_day",
      "status": 0,
      "cors": false,
      "ok": false,
      "error": "fetch failed"
     }
    ],
+   "of": 2
+  },
+  "iss_far": {
+   "ok": true,
    "of": 1
   },
   "vs_pole": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=-89.99&longitude=0&current=temperature_2m",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 2
   },
   "el_cheap": {
@@ -443,16 +434,7 @@
    "of": 1
   },
   "bp_iss_raw": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.wheretheiss.at/v1/satellites/25544",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 1
   }
  }
