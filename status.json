@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15T23:14:13.682Z",
+ "checked": "2026-12-16T14:29:36.674Z",
  "urls": 247,
  "failing": 3,
  "results": {
@@ -44,7 +44,30 @@
    "of": 14
   },
   "forecast": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=59.33&longitude=18.07&hourly=temperature_2m,precipitation&forecast_hours=24&timezone=auto",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    },
+    {
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=59.33&longitude=18.07&hourly=temperature_2m,precipitation&forecast_hours=48&timezone=auto",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    },
+    {
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=59.33&longitude=18.07&hourly=wind_speed_10m,wind_gusts_10m&forecast_hours=24&timezone=auto",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 4
   },
   "coin_chart": {
@@ -79,19 +102,19 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-15&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-16&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-15&biddingArea=SE1",
-     "status": 403,
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-16&biddingArea=SE1",
+     "status": 200,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-15&biddingArea=SE2",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-16&biddingArea=SE2",
      "status": 403,
      "cors": false,
      "ok": false
@@ -108,16 +131,7 @@
    "of": 3
   },
   "aurora": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.open-meteo.com/v1/forecast?latitude=69.65&longitude=18.96&current=cloud_cover,is_day",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 2
   },
   "iss_far": {
