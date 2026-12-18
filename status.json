@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-17T09:56:58.108Z",
+ "checked": "2026-12-18T09:41:41.532Z",
  "urls": 247,
- "failing": 2,
+ "failing": 4,
  "results": {
   "elpris": {
    "ok": true,
@@ -79,20 +79,20 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-17&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-18&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-17&biddingArea=SE1",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-18&biddingArea=SE1",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-17&biddingArea=SE2",
-     "status": 200,
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-18&biddingArea=SE2",
+     "status": 403,
      "cors": false,
      "ok": false
     }
@@ -108,7 +108,16 @@
    "of": 3
   },
   "aurora": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=69.65&longitude=18.96&current=cloud_cover,is_day",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 2
   },
   "iss_far": {
@@ -220,7 +229,15 @@
    "of": 1
   },
   "bp_meme": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://meme-api.com/gimme",
+     "status": 530,
+     "cors": false,
+     "ok": false
+    }
+   ],
    "of": 1
   },
   "bp_f1_next": {
