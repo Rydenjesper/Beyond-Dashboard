@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-18T09:41:41.532Z",
+ "checked": "2026-12-19T09:18:44.797Z",
  "urls": 247,
- "failing": 4,
+ "failing": 6,
  "results": {
   "elpris": {
    "ok": true,
@@ -79,20 +79,20 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-18&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-19&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-18&biddingArea=SE1",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-19&biddingArea=SE1",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-18&biddingArea=SE2",
-     "status": 403,
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-19&biddingArea=SE2",
+     "status": 200,
      "cors": false,
      "ok": false
     }
@@ -108,16 +108,7 @@
    "of": 3
   },
   "aurora": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.open-meteo.com/v1/forecast?latitude=69.65&longitude=18.96&current=cloud_cover,is_day",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 2
   },
   "iss_far": {
@@ -153,7 +144,15 @@
    "of": 1
   },
   "github": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.github.com/repos/anthropics/claude-code",
+     "status": 403,
+     "cors": true,
+     "ok": false
+    }
+   ],
    "of": 1
   },
   "npm": {
@@ -229,15 +228,7 @@
    "of": 1
   },
   "bp_meme": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://meme-api.com/gimme",
-     "status": 530,
-     "cors": false,
-     "ok": false
-    }
-   ],
+   "ok": true,
    "of": 1
   },
   "bp_f1_next": {
@@ -257,7 +248,16 @@
    "of": 1
   },
   "bp_eonet": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=open&limit=20",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 1
   },
   "bp_solar_flare": {
@@ -405,7 +405,16 @@
    "of": 1
   },
   "bp_trivia": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://opentdb.com/api.php?amount=1",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 1
   },
   "bp_quote": {
@@ -421,7 +430,15 @@
    "of": 1
   },
   "bp_gh_firehose": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.github.com/events?per_page=20",
+     "status": 403,
+     "cors": true,
+     "ok": false
+    }
+   ],
    "of": 1
   },
   "bp_devto": {
