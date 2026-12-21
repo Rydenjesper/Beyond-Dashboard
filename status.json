@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-20T09:27:54.659Z",
+ "checked": "2026-12-21T10:42:02.159Z",
  "urls": 247,
- "failing": 7,
+ "failing": 4,
  "results": {
   "elpris": {
    "ok": true,
@@ -68,7 +68,16 @@
    "of": 1
   },
   "ecb": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MLFR.LEV?lastNObservations=1&format=jsondata",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "timeout"
+    }
+   ],
    "of": 6
   },
   "eurostat": {
@@ -79,19 +88,19 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-20&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-21&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-20&biddingArea=SE1",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-21&biddingArea=SE1",
      "status": 200,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-20&biddingArea=SE2",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-21&biddingArea=SE2",
      "status": 403,
      "cors": false,
      "ok": false
@@ -108,16 +117,7 @@
    "of": 3
   },
   "aurora": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.open-meteo.com/v1/forecast?latitude=69.65&longitude=18.96&current=cloud_cover,is_day",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 2
   },
   "iss_far": {
@@ -125,16 +125,7 @@
    "of": 1
   },
   "vs_pole": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.open-meteo.com/v1/forecast?latitude=-89.99&longitude=0&current=temperature_2m",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 2
   },
   "el_cheap": {
@@ -146,16 +137,7 @@
    "of": 4
   },
   "umbrella": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.open-meteo.com/v1/forecast?latitude=59.33&longitude=18.07&minutely_15=precipitation&forecast_minutely_15=4",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 2
   },
   "brief": {
@@ -403,16 +385,7 @@
    "of": 1
   },
   "bp_potomac": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=01646500&parameterCd=00060",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 1
   },
   "bp_riksdagen": {
