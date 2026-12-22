@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T10:42:02.159Z",
+ "checked": "2026-12-22T10:21:04.732Z",
  "urls": 247,
  "failing": 4,
  "results": {
@@ -71,7 +71,14 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MLFR.LEV?lastNObservations=1&format=jsondata",
+     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?startPeriod=2024-12-22&format=jsondata",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "timeout"
+    },
+    {
+     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MRR_FR.LEV?lastNObservations=1&format=jsondata",
      "status": 0,
      "cors": false,
      "ok": false,
@@ -88,20 +95,20 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-21&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-22&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-21&biddingArea=SE1",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-22&biddingArea=SE1",
      "status": 200,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-21&biddingArea=SE2",
-     "status": 403,
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-22&biddingArea=SE2",
+     "status": 200,
      "cors": false,
      "ok": false
     }
@@ -117,7 +124,16 @@
    "of": 3
   },
   "aurora": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.open-meteo.com/v1/forecast?latitude=69.65&longitude=18.96&current=cloud_cover,is_day",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 2
   },
   "iss_far": {
@@ -205,15 +221,7 @@
    "of": 1
   },
   "bp_uk_carbon": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.carbonintensity.org.uk/intensity",
-     "status": 500,
-     "cors": false,
-     "ok": false
-    }
-   ],
+   "ok": true,
    "of": 1
   },
   "bp_btc_fees": {
