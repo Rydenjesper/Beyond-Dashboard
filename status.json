@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-23T10:12:36.988Z",
+ "checked": "2026-12-24T10:28:59.489Z",
  "urls": 247,
- "failing": 3,
+ "failing": 4,
  "results": {
   "elpris": {
    "ok": true,
@@ -68,30 +68,7 @@
    "of": 1
   },
   "ecb": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?startPeriod=2024-12-23&format=jsondata",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "timeout"
-    },
-    {
-     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MRR_FR.LEV?startPeriod=2024-12-23&format=jsondata",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "timeout"
-    },
-    {
-     "url": "https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.MLFR.LEV?lastNObservations=1&format=jsondata",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "timeout"
-    }
-   ],
+   "ok": true,
    "of": 6
   },
   "eurostat": {
@@ -102,19 +79,19 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-23&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-24&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-23&biddingArea=SE1",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-24&biddingArea=SE1",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-23&biddingArea=SE2",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-24&biddingArea=SE2",
      "status": 403,
      "cors": false,
      "ok": false
@@ -331,7 +308,16 @@
    "of": 1
   },
   "bp_advice": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://api.adviceslip.com/advice",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 1
   },
   "bp_dad_joke": {
@@ -411,7 +397,16 @@
    "of": 1
   },
   "bp_trivia": {
-   "ok": true,
+   "ok": false,
+   "failed": [
+    {
+     "url": "https://opentdb.com/api.php?amount=1",
+     "status": 0,
+     "cors": false,
+     "ok": false,
+     "error": "fetch failed"
+    }
+   ],
    "of": 1
   },
   "bp_quote": {
