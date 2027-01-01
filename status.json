@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-31T11:02:59.109Z",
+ "checked": "2027-01-01T11:11:33.128Z",
  "urls": 247,
- "failing": 5,
+ "failing": 3,
  "results": {
   "elpris": {
    "ok": true,
@@ -79,19 +79,19 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-31&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2027-01-01&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-31&biddingArea=SE1",
-     "status": 403,
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2027-01-01&biddingArea=SE1",
+     "status": 200,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2026-12-31&biddingArea=SE2",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2027-01-01&biddingArea=SE2",
      "status": 200,
      "cors": false,
      "ok": false
@@ -125,16 +125,7 @@
    "of": 1
   },
   "vs_pole": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.open-meteo.com/v1/forecast?latitude=-89.99&longitude=0&current=temperature_2m",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 2
   },
   "el_cheap": {
@@ -146,16 +137,7 @@
    "of": 4
   },
   "umbrella": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.open-meteo.com/v1/forecast?latitude=59.33&longitude=18.07&minutely_15=precipitation&forecast_minutely_15=4",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 2
   },
   "brief": {
