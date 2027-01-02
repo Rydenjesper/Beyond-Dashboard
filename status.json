@@ -1,7 +1,7 @@
 {
- "checked": "2027-01-01T11:11:33.128Z",
+ "checked": "2027-01-02T10:28:46.015Z",
  "urls": 247,
- "failing": 3,
+ "failing": 2,
  "results": {
   "elpris": {
    "ok": true,
@@ -79,20 +79,20 @@
    "ok": false,
    "failed": [
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2027-01-01&biddingArea=SE",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2027-01-02&biddingArea=SE",
      "status": 403,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2027-01-01&biddingArea=SE1",
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2027-01-02&biddingArea=SE1",
      "status": 200,
      "cors": false,
      "ok": false
     },
     {
-     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2027-01-01&biddingArea=SE2",
-     "status": 200,
+     "url": "https://www.svk.se/services/controlroom/v2/situation?date=2027-01-02&biddingArea=SE2",
+     "status": 403,
      "cors": false,
      "ok": false
     }
@@ -108,16 +108,7 @@
    "of": 3
   },
   "aurora": {
-   "ok": false,
-   "failed": [
-    {
-     "url": "https://api.open-meteo.com/v1/forecast?latitude=69.65&longitude=18.96&current=cloud_cover,is_day",
-     "status": 0,
-     "cors": false,
-     "ok": false,
-     "error": "fetch failed"
-    }
-   ],
+   "ok": true,
    "of": 2
   },
   "iss_far": {
